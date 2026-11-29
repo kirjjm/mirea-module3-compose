@@ -1,0 +1,17 @@
+{
+  "generator": "Material Theme Builder",
+  "upstream": "https://github.com/material-foundation/material-theme-builder/tree/gh-pages",
+  "upstream_commit": "a0af99fc1e8f4fd5abca4a85371716f95a47b36b",
+  "seed": "#386A20",
+  "display_font": "Montserrat",
+  "body_font": "Montserrat",
+  "format": "Jetpack Compose (Theme.kt)",
+  "sha256": "9d100957706e598cba89b8780ae3e39db5045f3a1402ae308c3c609b08d6c6a3",
+  "adaptations": [
+    "Package name",
+    "Local TTF fonts",
+    "AppShapes",
+    "Standard light and dark schemes; dynamic wallpaper colors disabled"
+  ],
+  "execution": "Official published editor run locally after repairing its loader; export algorithm unchanged"
+}
